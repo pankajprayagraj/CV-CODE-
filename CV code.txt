@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> CV</title>
+<style>
+.cv-container {
+  border: 2px solid #000;  
+  padding: 20px; 
+  width: 500px;
+}
+</style>
+</head>
+<body>
+
+<div class="cv-container">
+   <center><h1 style ="background-color:bisque"> MY CV</h1></center>
+   <h1>Name- Pankaj Singh</h1>
+   <h3>ADD- Dihiya Nathupur Koraon Prayagraj</h3>
+   <h3>Mobile No: 8127890774</h3>
+   <h3>E-mail: pankajsinghdihiya789@gmail.com</h3>
+   <center><h1 style="background-color:bisque;">CAREER OBJECTIVES:</h1></center>
+   <h3> A career objective for game coding and hacking focuses on applying programming skills to create engaging gameplay and secure systems. A good objective would state your passion for innovative game design, your technical expertise in languages like C++ or Python, and your desire to contribute to compelling player experiences or secure game infrastructure within a dynamic development team.  </h5>
+    <center><h1 style="background-color:bisque">ACADEMIC DETAILS</h1></center>
+    <h1 style ="color:black;"> INTERMEDIATE</h1>
+ 
+    <h3> SCHOOL    :    Sardar, Patel, Inter, College(koraon)</h3>
+    <h3> BOARD     :    U.P Board(hindi medium)</h3>
+    <h3>DIVISION   :    1st</h3>
+    
+    <center><h1 style="background-color:bisque">COMPUTER PROFICIENCY:</h1></center>
+    <h3>Technical     :     coding</h3>
+    <center> <h1 style="background-color:bisque"> HOBBIES & INTERESTS:</h1> </center>
+    <h3>Gamming</h3>
+    <h3>Hacking</h3>
+    <h3>Coding</h3>
+
+
+</div>
+
+</body>
+</html>
